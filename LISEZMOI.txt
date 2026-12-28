@@ -1,0 +1,18 @@
+1. GITHUB : envoie index.html, config.js, sw.js, manifest.webmanifest et les 2 icônes dans ton dépôt. Active Settings > Pages.
+   Le site fonctionne déjà (IA par copier-coller, données sur l'appareil).
+
+2. COMPTES ET SYNCHRONISATION (facultatif)
+ a. Crée un projet sur supabase.com.
+ b. SQL Editor : colle supabase/table.sql, puis Run.
+ c. Authentication > URL Configuration : mets l'adresse de ton site dans Site URL.
+ d. Dans les réglages API du projet, copie l'URL et la clé publique (publishable ou anon, JAMAIS la clé secrète) dans config.js, puis renvoie config.js sur GitHub.
+ e. Sur le site : Progrès > Mon compte > Créer mon compte.
+
+3. IA INTÉGRÉE (facultatif, payante)
+ a. Crée une clé API sur platform.claude.com et fixe une limite de dépenses.
+ b. Supabase > Edge Functions : crée une fonction nommée ia, colle supabase/ia.ts, déploie.
+ c. Désactive "Verify JWT" pour cette fonction (le code vérifie lui-même ton compte).
+ d. Dans les secrets des fonctions, ajoute ANTHROPIC_API_KEY (ta clé) et ALLOWED_EMAIL (l'e-mail de ton compte Studyverse).
+
+La clé API ne va JAMAIS sur GitHub.
+Synchronisation : la version modifiée le plus récemment remplace l'autre. Évite d'utiliser deux appareils en même temps.
